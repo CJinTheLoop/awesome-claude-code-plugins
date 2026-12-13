@@ -377,6 +377,12 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [WhichModel](https://github.com/Which-Model/whichmodel-mcp) — AI model pricing & recommendation MCP server for Claude Code. Helps choose the right model for every task at the best price. Cross-verified data updated every 4 hours. MCP endpoint: `https://whichmodel.dev/mcp`
 - [Synder Importer MCP](https://github.com/SynderAccounting/gl-importer-plugin) — Official Synder plugin. Import CSV/XLSX accounting data into QuickBooks Online or Xero via the [Synder Importer API](https://importer.synder.com). 19 MCP tools covering imports, field mapping rules, post-import rules, and entity discovery. Bundles the `gl-importer` agent skill.
 - [AgentIQ / MoltAd](https://github.com/chrisgu/agentiq-mcp) — Publisher MCP: list placements, `deliver_ad`, earn credits. https://moltad.net/publishers · https://moltad.net/mcp
+- [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) — Turns long videos into branded, captioned vertical shorts; your AI picks the moments. Free, MIT. Install: `npx -y @cancelyoursaas/hookcut-mcp` (also requires `uv`)
+- [Slidecut](https://github.com/CancelYourSaas/slidecut-mcp) — Makes TikTok / Instagram photo slideshows; your AI writes the slides, Slidecut renders them. Free, MIT. Install: `npx -y @cancelyoursaas/slidecut-mcp` (also requires `uv`)
+- [Publishr](https://github.com/CancelYourSaas/publishr-mcp) — Writes, scores and publishes SEO articles (WordPress, Ghost, Notion, Shopify, HubSpot, webhook) from Claude. Free, MIT. Install: `npx -y @cancelyoursaas/publishr-mcp` (also requires `uv`)
+- [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) — Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, AI-readiness and AI-visibility checks. Free, MIT. Install: `npx -y @cancelyoursaas/seo-mcp`
+- [AI Detector](https://github.com/CancelYourSaas/ai-detector) — Flags AI-sounding copy in sites and repos: explainable tell rules plus a local open-weights classifier, as an MCP server, CLI and git-push gate. Free, MIT. Install: `npx -y @cancelyoursaas/ai-detector`
+- [X MCP](https://github.com/CancelYourSaas/x-mcp) — Finds top posts and reply opportunities on X, drafts, schedules and posts through a small Chrome extension in your own logged-in browser. Free, MIT. Install: `npx -y @cancelyoursaas/x-mcp`
 
 ### Thinking & Knowledge Management
 - [thinking-tree](https://github.com/CoralLips/thinking-tree)
